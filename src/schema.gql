@@ -1,0 +1,22 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+input CreateUserInput {
+  email: String!
+  name: String!
+}
+
+type Mutation {
+  createUser(data: CreateUserInput!): UserType!
+}
+
+type Query {
+  users: [UserType!]
+}
+
+type UserType {
+  email: String!
+  id: ID!
+  name: String!
+}
