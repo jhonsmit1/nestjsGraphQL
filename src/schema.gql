@@ -9,9 +9,11 @@ input CreateUserInput {
 
 type Mutation {
   createUser(data: CreateUserInput!): UserType!
+  login(email: String!, password: String!): String!
 }
 
 type Query {
+  me: String!
   users: [UserType!]
 }
 

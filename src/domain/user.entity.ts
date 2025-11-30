@@ -1,3 +1,5 @@
+//Representa reglas de negocio puras
+
 export class User {
   constructor(
     public readonly id: string,

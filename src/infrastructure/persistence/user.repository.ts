@@ -1,3 +1,5 @@
+
+// Todas las implementaciones concretas: repositorios reales, adaptadores, bases de datos, logger, JWT, etc.
 import { Injectable } from '@nestjs/common';
 import { UserRepositoryPort } from 'src/application/ports/user-repository.port';
 import { User } from 'src/domain/user.entity';
